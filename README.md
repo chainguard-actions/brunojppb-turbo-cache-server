@@ -31,6 +31,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | 5.0.3 | [`5.0.3`](https://github.com/chainguard-actions/brunojppb-turbo-cache-server/tree/5.0.3) | [`e256767`](https://github.com/brunojppb/turbo-cache-server/commit/e25676709c739d9f8f4349d433b5063584eb2d90) | [`HARDENING.md`](https://github.com/chainguard-actions/brunojppb-turbo-cache-server/blob/5.0.3/HARDENING.md) |
 | 5.0.4 | [`5.0.4`](https://github.com/chainguard-actions/brunojppb-turbo-cache-server/tree/5.0.4) | [`7d5eed8`](https://github.com/brunojppb/turbo-cache-server/commit/7d5eed8f1768a2209c88b2af58da1827b47eedcc) | [`HARDENING.md`](https://github.com/chainguard-actions/brunojppb-turbo-cache-server/blob/5.0.4/HARDENING.md) |
 | 5.0.5 | [`5.0.5`](https://github.com/chainguard-actions/brunojppb-turbo-cache-server/tree/5.0.5) | [`72d6822`](https://github.com/brunojppb/turbo-cache-server/commit/72d6822f44de7f40d90500f93a1e1d04f15b5c69) | [`HARDENING.md`](https://github.com/chainguard-actions/brunojppb-turbo-cache-server/blob/5.0.5/HARDENING.md) |
+| 5.0.6 | [`5.0.6`](https://github.com/chainguard-actions/brunojppb-turbo-cache-server/tree/5.0.6) | [`e6357cf`](https://github.com/brunojppb/turbo-cache-server/commit/e6357cf0fc3db85b32bede5c71f3412bb840da52) | [`HARDENING.md`](https://github.com/chainguard-actions/brunojppb-turbo-cache-server/blob/5.0.6/HARDENING.md) |
 
 ## Privacy
 
