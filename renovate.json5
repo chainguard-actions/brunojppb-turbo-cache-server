@@ -1,0 +1,43 @@
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: ["config:recommended", "helpers:pinGitHubActionDigestsToSemver"],
+  lockFileMaintenance: {
+    enabled: true,
+    automerge: true,
+    schedule: "before 5am on monday"
+  },
+  packageRules: [
+    {
+      matchManagers: ["cargo"],
+      matchPackageNames: [
+        "opentelemetry",
+        "opentelemetry_sdk",
+        "opentelemetry-otlp",
+        "opentelemetry-semantic-conventions",
+        "tracing-opentelemetry"
+      ],
+      groupName: "opentelemetry"
+    },
+    {
+      matchDepNames: ["rust"],
+      groupName: "rust toolchain"
+    },
+    {
+      // The dockerfile manager cannot edit a value held in an ARG.
+      matchManagers: ["dockerfile"],
+      matchDepNames: ["rust"],
+      enabled: false
+    }
+  ],
+  customManagers: [
+    {
+      customType: "regex",
+      managerFilePatterns: ["/^Dockerfile$/"],
+      matchStrings: ["ARG RUST_VERSION=(?<currentValue>\\S+)"],
+      depNameTemplate: "rust",
+      datasourceTemplate: "docker",
+      packageNameTemplate: "rust",
+      versioningTemplate: "docker"
+    }
+  ]
+}
